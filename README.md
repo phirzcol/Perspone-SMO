@@ -11,6 +11,9 @@ Standalone Player Engine & Game Launcher for **Perspone-SMO** (runs `sprawl_isle
 - **Top-Center Compass & Goal Choice Page (`[G]`)**: Track the Main Storyline or any Radial Dungeon with automatic cross-map routing
 - **PC Speedups & Borderless Fullscreen**: Direct Win32 `StretchDIBits` rendering, unrolled RGB565 conversion, high-priority worker threads, and `F11` / `Alt+Enter` / Settings Fullscreen toggle
 
+## Play with a Raspberry Pi AI Companion
+Want to host an always-on World Server or play alongside **Pi-Winter / Tessa / Nuro / Mute** on a Raspberry Pi? See **[`PI_AI_SETUP.md`](PI_AI_SETUP.md)** for zero-dependency setup steps, download commands, optional local LLM integration, and `systemd` auto-start.
+
 ## Build & Run
 ```bat
 build_perspone_smo.bat
