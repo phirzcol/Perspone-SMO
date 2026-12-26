@@ -1,0 +1,15 @@
+# Perspone-SMO v1.0 Git Ignore
+*.exe
+*.pdb
+*.log
+perspone_smo.ini
+sd/perspone_launch.cfg
+sd/sprawl_save.dat
+sd/sprawl_name.txt
+sd/apps/sprawl_isle_save.bin
+sd/apps/sprawl_player_name.txt
+server/world_state.json
+server/telegram_config.json
+server/ai_memories/
+__pycache__/
+*.pyc
